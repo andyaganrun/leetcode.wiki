@@ -36,6 +36,6 @@ class Solution(object):
                 seen[i] = True
                 i, count= nums[i], count+ 1
             ans = max(ans, count)
-            step = 0
+            count = 0
         return ans
 ```
